@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="社区活动室兼旧物角午后占位摄影底片">
+  <defs>
+    <linearGradient id="hallWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDD9CE" />
+      <stop offset="100%" stop-color="#C6C1B5" />
+    </linearGradient>
+    <linearGradient id="windowDay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9D0CE" />
+      <stop offset="100%" stop-color="#E5E3DA" />
+    </linearGradient>
+    <linearGradient id="floorDay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A6A095" />
+      <stop offset="100%" stop-color="#878177" />
+    </linearGradient>
+    <linearGradient id="vignetteHall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1916" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#1A1916" stop-opacity="0" />
+      <stop offset="100%" stop-color="#181714" stop-opacity="0.48" />
+    </linearGradient>
+    <filter id="grainHall">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="532" fill="url(#hallWall)" />
+  <rect y="532" width="1200" height="218" fill="url(#floorDay)" />
+  <line x1="0" y1="532" x2="1200" y2="532" stroke="#8F8A7F" stroke-width="3" />
+
+  <!-- Tall north-facing community center windows -->
+  <g>
+    <rect x="64" y="64" width="214" height="354" fill="url(#windowDay)" stroke="#68665F" stroke-width="8" />
+    <rect x="306" y="64" width="214" height="354" fill="url(#windowDay)" stroke="#68665F" stroke-width="8" />
+    <line x1="64" y1="240" x2="278" y2="240" stroke="#68665F" stroke-width="5" />
+    <line x1="306" y1="240" x2="520" y2="240" stroke="#68665F" stroke-width="5" />
+  </g>
+
+  <!-- Soft daylight polygons on floor -->
+  <polygon points="64,532 278,532 396,750 120,750" fill="#E9E6DC" opacity="0.24" />
+  <polygon points="306,532 520,532 652,750 384,750" fill="#E9E6DC" opacity="0.22" />
+
+  <!-- Community notice board -->
+  <rect x="572" y="114" width="216" height="168" fill="#5D6B67" stroke="#454E4B" stroke-width="6" />
+  <rect x="594" y="138" width="52" height="66" fill="#EDEAE0" />
+  <rect x="658" y="144" width="60" height="48" fill="#E6DFCE" />
+  <rect x="728" y="136" width="42" height="58" fill="#EDEAE0" />
+  <rect x="604" y="216" width="84" height="44" fill="#D9D2C1" />
+
+  <!-- Consignment wooden shelf with old flatbed film scanner -->
+  <g transform="translate(832, 108)">
+    <rect x="0" y="0" width="308" height="426" fill="#7D6B58" />
+    <rect x="16" y="18" width="276" height="118" fill="#635445" />
+    <rect x="16" y="154" width="276" height="122" fill="#635445" />
+    <rect x="16" y="294" width="276" height="116" fill="#635445" />
+
+    <!-- Vintage film scanner on middle shelf -->
+    <g transform="translate(46, 212)">
+      <rect x="0" y="18" width="184" height="44" rx="3" fill="#C9C5B9" stroke="#57554E" stroke-width="2" />
+      <rect x="6" y="8" width="172" height="14" rx="2" fill="#B2AEA2" stroke="#57554E" stroke-width="1.5" />
+      <rect x="148" y="34" width="18" height="8" fill="#2F4947" />
+      <line x1="16" y1="38" x2="112" y2="38" stroke="#6E6C64" stroke-width="2" />
+    </g>
+
+    <!-- Framed old photos & cardboard boxes on top/bottom shelves -->
+    <rect x="34" y="54" width="64" height="80" fill="#B8B2A4" stroke="#4D4942" stroke-width="3" />
+    <rect x="114" y="68" width="52" height="66" fill="#9E9789" stroke="#4D4942" stroke-width="3" />
+    <rect x="184" y="84" width="86" height="50" fill="#A89378" />
+    <rect x="36" y="336" width="112" height="72" fill="#9D886C" />
+    <rect x="164" y="346" width="104" height="62" fill="#8B7C68" />
+  </g>
+
+  <!-- Folding table in foreground -->
+  <rect x="132" y="478" width="560" height="20" fill="#8D8579" />
+  <line x1="176" y1="498" x2="156" y2="672" stroke="#57544E" stroke-width="8" />
+  <line x1="646" y1="498" x2="666" y2="672" stroke="#57544E" stroke-width="8" />
+
+  <rect width="1200" height="750" fill="url(#vignetteHall)" />
+  <rect width="1200" height="750" filter="url(#grainHall)" />
+</svg>
