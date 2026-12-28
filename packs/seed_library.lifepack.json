@@ -1,0 +1,102 @@
+{
+  "format": "lifepack.v1",
+  "manifest": {
+    "packId": "seed_library",
+    "version": "1.0.0",
+    "authorRef": "tester_seed",
+    "engineRange": ">=0.2.0-a3 <1.0.0",
+    "schemaVersion": "1.0.0-w05.a3",
+    "contract": "W05-A.3",
+    "dependencies": [
+      {
+        "id": "pack_huaishu_base",
+        "versionRange": "0.2.0"
+      }
+    ],
+    "conflicts": [],
+    "lineage": [],
+    "grantRefs": [],
+    "license": "Local private test",
+    "aiRequirement": "none_full",
+    "requiredFeatures": [],
+    "assets": [],
+    "startRef": "pack_huaishu_base@0.2.0",
+    "roleRefs": [
+      "p1"
+    ],
+    "modules": [
+      {
+        "id": "seed_library:balcony",
+        "version": "1.0.0",
+        "requires": [],
+        "provides": [
+          "seed_library:seed_sorting"
+        ],
+        "conflicts": [],
+        "definitions": [
+          {
+            "id": "seed_library:seed_sorting",
+            "templateRef": "core:tpl_social_activity",
+            "params": {
+              "entryFeeFen": 0,
+              "durationMinutes": 35
+            },
+            "requirements": [
+              {
+                "left": {
+                  "ref": "p1",
+                  "field": "self.location"
+                },
+                "op": "eq",
+                "right": "place_community"
+              }
+            ],
+            "effectRefs": [
+              "core:effect_occupy_slot"
+            ],
+            "reportKey": "seed_library:sorted"
+          }
+        ],
+        "testRefs": [
+          "F06.seed"
+        ]
+      }
+    ],
+    "spoilerLevel": "none",
+    "testRefs": [
+      "F06.seed"
+    ]
+  },
+  "definitions": {
+    "routes": [],
+    "opportunities": [],
+    "supplies": [
+      {
+        "id": "seed_library:mint_cuttings",
+        "version": 1,
+        "pool": "seed_library:plant_shelf",
+        "window": {
+          "startTick": 1920,
+          "endTick": 10080
+        },
+        "remaining": 2,
+        "constraints": {
+          "minPriceFen": 100,
+          "maxPriceFen": 300,
+          "allowedKinds": [
+            "item"
+          ]
+        }
+      }
+    ],
+    "narrativeTemplates": [
+      {
+        "reportKey": "seed_library:sorted",
+        "channel": "notice_board",
+        "templateText": "阳台种子库分装日。请在小纸袋上写下采收月份，薄荷插枝单独放在窗台。",
+        "allowedPlaceholders": []
+      }
+    ]
+  },
+  "initialWorld": null
+}
