@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="老楼合租屋302深夜占位摄影底片">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E252B" />
+      <stop offset="65%" stop-color="#2E373E" />
+      <stop offset="100%" stop-color="#454A4A" />
+    </linearGradient>
+    <linearGradient id="roomWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#42413D" />
+      <stop offset="100%" stop-color="#2E2D2A" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="76%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#D7BA89" stop-opacity="0.46" />
+      <stop offset="55%" stop-color="#A68C64" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#2A2926" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignetteNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101214" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#101214" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0D0F10" stop-opacity="0.6" />
+    </linearGradient>
+    <filter id="grainNight">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.075" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#roomWall)" />
+  <rect width="1200" height="750" fill="url(#lampGlow)" />
+
+  <!-- Old steel-frame apartment window -->
+  <rect x="92" y="76" width="528" height="394" fill="url(#nightSky)" />
+
+  <!-- Neighboring residential walkup block across courtyard -->
+  <rect x="92" y="210" width="256" height="260" fill="#23282C" />
+  <rect x="372" y="182" width="248" height="288" fill="#1E2327" />
+  <!-- Two dimly lit windows in distance -->
+  <rect x="164" y="256" width="24" height="30" fill="#C4A672" opacity="0.58" />
+  <rect x="448" y="246" width="26" height="30" fill="#A5B0B2" opacity="0.34" />
+  <rect x="518" y="302" width="26" height="30" fill="#C4A672" opacity="0.44" />
+
+  <!-- Window panes & security bars -->
+  <g stroke="#292B2B" stroke-width="9" fill="none">
+    <rect x="92" y="76" width="528" height="394" />
+    <line x1="356" y1="76" x2="356" y2="470" />
+    <line x1="92" y1="202" x2="620" y2="202" stroke-width="6" />
+  </g>
+
+  <!-- Tiled windowsill with radiator below -->
+  <rect x="76" y="470" width="560" height="24" fill="#7D786E" />
+  <g fill="#5C5A54" opacity="0.65">
+    <rect x="128" y="514" width="20" height="122" rx="3" />
+    <rect x="158" y="514" width="20" height="122" rx="3" />
+    <rect x="188" y="514" width="20" height="122" rx="3" />
+    <rect x="218" y="514" width="20" height="122" rx="3" />
+    <rect x="248" y="514" width="20" height="122" rx="3" />
+    <rect x="278" y="514" width="20" height="122" rx="3" />
+  </g>
+
+  <!-- Shared room wooden desk on right -->
+  <polygon points="560,516 1200,504 1200,750 530,750" fill="#5A4D41" />
+  <line x1="560" y1="516" x2="1200" y2="504" stroke="#9B866B" stroke-width="2.5" opacity="0.7" />
+
+  <!-- Simple desk lamp -->
+  <g>
+    <rect x="936" y="486" width="76" height="16" rx="3" fill="#323433" />
+    <path d="M974 486 L988 358 L918 308" stroke="#3B3D3C" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="884,328 946,294 962,334 892,354" fill="#3D4C4A" />
+    <ellipse cx="922" cy="342" rx="30" ry="9" fill="#E6CF9F" opacity="0.85" />
+  </g>
+
+  <!-- Open ledger notebook & ceramic mug -->
+  <rect x="688" y="492" width="146" height="28" fill="#CFC8B8" />
+  <line x1="761" y1="492" x2="761" y2="520" stroke="#7A7468" stroke-width="1.5" />
+  <rect x="854" y="468" width="38" height="44" rx="4" fill="#8C8980" />
+  <path d="M892 478 C904 478 904 502 892 502" stroke="#8C8980" stroke-width="4" fill="none" />
+
+  <rect width="1200" height="750" fill="url(#vignetteNight)" />
+  <rect width="1200" height="750" filter="url(#grainNight)" />
+</svg>
